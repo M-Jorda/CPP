@@ -27,7 +27,6 @@
 # define SHRUBNAME		"_shrubbery"
 # define SHRUBTREES		"   *        *\n  ***      ***\n *****    *****\n\
 *******  *******\n   |        |"
-<
 # define GRADETOOLOW	"Grade is too low"
 # define GRADETOOHIGH	"Grade is too high"
 # define FORMNOTSIGNED	"This form is not signed"
